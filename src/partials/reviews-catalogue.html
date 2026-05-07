@@ -1,0 +1,959 @@
+<section class="reviews-catalogue-section section" id="reviews-catalogue">
+  <div class="reviews-catalogue-section-wrapper">
+    <div class="container reviews-catalogue-container">
+      <form action="" class="reviews-catalogue-form">
+        <div class="reviews-catalogue-toolbar">
+          <input
+            name="search"
+            type="search"
+            data-filter="search"
+            placeholder="Cerca per nome, genere o caratteristica"
+            class="reviews-catalogue-input"
+          />
+          <div class="reviews-catalogue-select-wrapper">
+            <select
+              name="genre"
+              data-filter="genre"
+              class="reviews-catalogue-select"
+            >
+              <option value="all">Tutti i generi</option>
+              <option value="Strategia">Strategia</option>
+              <option value="Fantasy">Fantasy</option>
+              <option value="Sci-fi">Sci-fi</option>
+              <option value="Co-op">Co-op</option>
+              <option value="Dungeon">Dungeon</option>
+              <option value="Farm">Farm</option>
+              <option value="Mitologia">Mitologia</option>
+              <option value="Espansione">Espansione</option>
+              <option value="MMORPG">MMORPG</option>
+              <option value="Simulazione">Simulazione</option>
+              <option value="Costruzione">Costruzione</option>
+              <option value="Gestione risorse">Gestione risorse</option>
+              <option value="Browser">Browser game</option>
+              <option value="Casual">Casual</option>
+            </select>
+            <svg class="reviews-select-icon" width="24" height="24">
+              <use href="./img/sprite.svg#icon-triangle"></use>
+            </svg>
+          </div>
+          <div class="reviews-catalogue-select-wrapper">
+            <select
+              name="sort"
+              data-filter="sort"
+              class="reviews-catalogue-select"
+            >
+              <option value="editorial">Ordina per lettura editoriale</option>
+              <option value="popularity">Ordina per popularita</option>
+              <option value="browser">Ordina per esperienza browser</option>
+              <option value="alphabetical">Ordina per alfabeticamente</option>
+            </select>
+            <svg class="reviews-select-icon" width="24" height="24">
+              <use href="./img/sprite.svg#icon-triangle"></use>
+            </svg>
+          </div>
+        </div>
+        <div class="reviews-catalogue-filter-chips">
+          <button
+            class="reviews-catalogue-filter-chip active"
+            type="button"
+            data-quick-filter="all"
+          >
+            Tutti
+          </button>
+          <button
+            class="reviews-catalogue-filter-chip"
+            type="button"
+            data-quick-filter="editorial"
+          >
+            Consigli della redazione
+          </button>
+          <button
+            class="reviews-catalogue-filter-chip"
+            type="button"
+            data-quick-filter="browser"
+          >
+            Migliori per browser
+          </button>
+          <button
+            class="reviews-catalogue-filter-chip"
+            type="button"
+            data-quick-filter="easy"
+          >
+            Facili da avviare
+          </button>
+          <button
+            class="reviews-catalogue-filter-chip"
+            type="button"
+            data-quick-filter="structured"
+          >
+            Più strutturati
+          </button>
+        </div>
+        <p class="reviews-catalogue-form-text">
+          9 piattaforme visibili su 9. Usa ricerca, categoria e ordinamento per
+          confrontare con più chiarezza.
+        </p>
+      </form>
+      <div class="reviews-catalogue-swiper-container">
+        <ul class="swiper-wrapper reviews-catalogue-swiper-wrapper">
+          <li
+            class="swiper-slide reviews-catalogue-list-item"
+            data-title="Dark Genesis"
+            data-genre="fantasy mmorpg browser"
+            data-score="9.2"
+            data-editorial="true"
+            data-browser="true"
+          >
+            <picture>
+              <source
+                srcset="./img/reviews/reviews-catalogue-img1-desk.png"
+                media="(min-width: 1440px)"
+                width="629"
+                height="307" />
+              <source
+                srcset="./img/reviews/reviews-catalogue-img1-mob.png"
+                width="375"
+                height="307" />
+              <img
+                class="reviews-catalogue-img"
+                src="./img/reviews/reviews-catalogue-img1-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="307"
+                loading="lazy"
+            /></picture>
+            <div class="reviews-catalogue-item-text-wrapper">
+              <div class="reviews-catalogue-item-type-wrapper">
+                <p class="reviews-catalogue-item-type">
+                  Solido per fantasy browser
+                </p>
+                <p class="reviews-catalogue-item-rating">Score 9.2</p>
+              </div>
+              <h3 class="reviews-catalogue-item-title">Dark Genesis</h3>
+              <p class="reviews-catalogue-item-text">
+                MMORPG fantasy con progressione, battaglie e sviluppo del
+                personaggio.<br />
+                <br />
+                Dark Genesis punta su un mondo mitologico ricco di conflitti,
+                evoluzione continua e presenza costante di contenuti da seguire
+                nel tempo. La costruzione della cittadella e il reclutamento di
+                alleati semi-divini danno al gioco una base più strutturata
+                rispetto a un semplice browser title lineare.
+              </p>
+              <ul class="reviews-catalogue-features-list">
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Progressione pensata per sessioni ripetute e crescita
+                    continua
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Buon equilibrio fra combattimento, sviluppo e ambientazione
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Presenza di elementi MMO che favoriscono permanenza e
+                    coinvolgimento
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Ideale per chi cerca fantasy, avanzamento e combattimenti
+                    regolari
+                  </p>
+                </li>
+              </ul>
+              <ul class="reviews-catalogue-tags-list">
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">MMORPG</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Fantasy</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Browser game</p>
+                </li>
+              </ul>
+              <div class="reviews-catalogue-btn-wrapper">
+                <a
+                  href="https://espritgames.com/darkgenesis/?esc=site_en_frontpage_catalog"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="reviews-catalogue-open-btn"
+                  >Apri il sito</a
+                >
+                <a
+                  href="./methodology.html"
+                  class="reviews-catalogue-evaluate-btn"
+                  >Come valutiamo</a
+                >
+              </div>
+            </div>
+          </li>
+          <li
+            class="swiper-slide reviews-catalogue-list-item"
+            data-title="Tentlan"
+            data-genre="strategia costruzione gestione risorse"
+            data-score="9.1"
+            data-editorial="true"
+            data-browser="false"
+          >
+            <picture>
+              <source
+                srcset="./img/reviews/reviews-catalogue-img2-desk.png"
+                media="(min-width: 1440px)"
+                width="629"
+                height="307" />
+              <source
+                srcset="./img/reviews/reviews-catalogue-img2-mob.png"
+                width="375"
+                height="307" />
+              <img
+                class="reviews-catalogue-img"
+                src="./img/reviews/reviews-catalogue-img2-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="307"
+                loading="lazy"
+            /></picture>
+            <div class="reviews-catalogue-item-text-wrapper">
+              <div class="reviews-catalogue-item-type-wrapper">
+                <p class="reviews-catalogue-item-type">
+                  Consigliato per strategia classica
+                </p>
+                <p class="reviews-catalogue-item-rating">Score 9.1</p>
+              </div>
+              <h3 class="reviews-catalogue-item-title">Tentlan</h3>
+              <p class="reviews-catalogue-item-text">
+                Strategia browser con città Maya, risorse, rituali e
+                combattimento.<br />
+                <br />
+                Tentlan costruisce la sua identità su gestione, espansione e
+                atmosfera storica-fantastica. È una piattaforma che parla
+                soprattutto a chi ama crescere lentamente, rafforzare il proprio
+                insediamento e leggere il gioco come una costruzione nel lungo
+                periodo.
+              </p>
+              <ul class="reviews-catalogue-features-list">
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Sviluppo della città con attenzione a economia e
+                    pianificazione
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Ambientazione Maya distintiva rispetto a molti strategy game
+                    browser
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Forte componente di crescita graduale e controllo delle
+                    risorse
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Interessante per chi cerca ordine, costruzione e diplomazia
+                  </p>
+                </li>
+              </ul>
+              <ul class="reviews-catalogue-tags-list">
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Strategia</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Costruzione</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Gestione risorse</p>
+                </li>
+              </ul>
+              <div class="reviews-catalogue-btn-wrapper">
+                <a
+                  href="https://int.tentlan.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="reviews-catalogue-open-btn"
+                  >Apri il sito</a
+                >
+                <a
+                  href="./methodology.html"
+                  class="reviews-catalogue-evaluate-btn"
+                  >Come valutiamo</a
+                >
+              </div>
+            </div>
+          </li>
+          <li
+            class="swiper-slide reviews-catalogue-list-item"
+            data-title="Outspace Game"
+            data-genre="strategia sci-fi mmorpg"
+            data-tags=""
+            data-score="9.0"
+            data-editorial="true"
+            data-browser="false"
+          >
+            <picture>
+              <source
+                srcset="./img/reviews/reviews-catalogue-img3-desk.png"
+                media="(min-width: 1440px)"
+                width="629"
+                height="307" />
+              <source
+                srcset="./img/reviews/reviews-catalogue-img3-mob.png"
+                width="375"
+                height="307" />
+              <img
+                class="reviews-catalogue-img"
+                src="./img/reviews/reviews-catalogue-img3-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="307"
+                loading="lazy"
+            /></picture>
+            <div class="reviews-catalogue-item-text-wrapper">
+              <div class="reviews-catalogue-item-type-wrapper">
+                <p class="reviews-catalogue-item-type">
+                  Molto valido per sci-fi live
+                </p>
+                <p class="reviews-catalogue-item-rating">Score 9.0</p>
+              </div>
+              <h3 class="reviews-catalogue-item-title">Outspace Game</h3>
+              <p class="reviews-catalogue-item-text">
+                Strategia spaziale in tempo reale con economia guidata dai
+                giocatori.<br />
+                <br />
+                Outspace si distingue per la sua scala: battaglie RTS, industria
+                player-driven, costruzione di megastrutture e un universo
+                pensato per dare importanza a movimento, logistica e controllo.
+                La lettura editoriale lo posiziona bene per chi non cerca
+                qualcosa di casual, ma un ecosistema più profondo e tecnico.
+              </p>
+              <ul class="reviews-catalogue-features-list">
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Combattimenti in tempo reale con approccio tattico chiaro
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Universo ampio, con espansione e wormhole come elementi
+                    centrali
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Economia tra giocatori che aggiunge profondità al loop
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Adatto a chi ama fantascienza, sistemi complessi e
+                    pianificazione
+                  </p>
+                </li>
+              </ul>
+              <ul class="reviews-catalogue-tags-list">
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Sci-fi</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Strategia</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">MMORPG</p>
+                </li>
+              </ul>
+              <div class="reviews-catalogue-btn-wrapper">
+                <a
+                  href="https://outspacegame.com/playnow/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="reviews-catalogue-open-btn"
+                  >Apri il sito</a
+                >
+                <a
+                  href="./methodology.html"
+                  class="reviews-catalogue-evaluate-btn"
+                  >Come valutiamo</a
+                >
+              </div>
+            </div>
+          </li>
+          <li
+            class="swiper-slide reviews-catalogue-list-item"
+            data-title="Friends & Dragons"
+            data-genre="fantasy co-op dungeon"
+            data-tags=""
+            data-score="8.9"
+            data-editorial="false"
+            data-browser="false"
+          >
+            <picture>
+              <source
+                srcset="./img/reviews/reviews-catalogue-img4-desk.png"
+                media="(min-width: 1440px)"
+                width="629"
+                height="307" />
+              <source
+                srcset="./img/reviews/reviews-catalogue-img4-mob.png"
+                width="375"
+                height="307" />
+              <img
+                class="reviews-catalogue-img"
+                src="./img/reviews/reviews-catalogue-img4-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="307"
+                loading="lazy"
+            /></picture>
+            <div class="reviews-catalogue-item-text-wrapper">
+              <div class="reviews-catalogue-item-type-wrapper">
+                <p class="reviews-catalogue-item-type">
+                  Buono per cooperazione leggera
+                </p>
+                <p class="reviews-catalogue-item-rating">Score 8.9</p>
+              </div>
+              <h3 class="reviews-catalogue-item-title">Friends & Dragons</h3>
+              <p class="reviews-catalogue-item-text">
+                Puzzle dungeon crawler cooperativo con eroi, progressione e
+                battaglie a turni.<br />
+                <br />
+                Friends & Dragons ha una struttura più accessibile rispetto ai
+                titoli di pura strategia, ma mantiene una buona profondità
+                grazie al numero di eroi, alle combinazioni di squadra e alla
+                natura cooperativa del gioco. È una scelta interessante per chi
+                vuole una componente fantasy meno pesante e più immediata.
+              </p>
+              <ul class="reviews-catalogue-features-list">
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Oltre 200 eroi da raccogliere e combinare
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Mix di puzzle, tattica e collaborazione
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Progressione leggibile anche per chi entra senza esperienza
+                    lunga
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Piacevole per chi cerca ritmo fantasy con forte identità da
+                    party
+                  </p>
+                </li>
+              </ul>
+              <ul class="reviews-catalogue-tags-list">
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Fantasy</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Co-op</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Dungeon</p>
+                </li>
+              </ul>
+              <div class="reviews-catalogue-btn-wrapper">
+                <a
+                  href="https://www.friendsanddragons.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="reviews-catalogue-open-btn"
+                  >Apri il sito</a
+                >
+                <a
+                  href="./methodology.html"
+                  class="reviews-catalogue-evaluate-btn"
+                  >Come valutiamo</a
+                >
+              </div>
+            </div>
+          </li>
+          <li
+            class="swiper-slide reviews-catalogue-list-item"
+            data-title="Elvenar"
+            data-genre="fantasy costruzione browser"
+            data-score="8.8"
+            data-editorial="false"
+            data-browser="true"
+          >
+            <picture>
+              <source
+                srcset="./img/reviews/reviews-catalogue-img5-desk.png"
+                media="(min-width: 1440px)"
+                width="629"
+                height="307" />
+              <source
+                srcset="./img/reviews/reviews-catalogue-img5-mob.png"
+                width="375"
+                height="307" />
+              <img
+                class="reviews-catalogue-img"
+                src="./img/reviews/reviews-catalogue-img5-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="307"
+                loading="lazy"
+            /></picture>
+            <div class="reviews-catalogue-item-text-wrapper">
+              <div class="reviews-catalogue-item-type-wrapper">
+                <p class="reviews-catalogue-item-type">
+                  Ottimo per city-building fantasy
+                </p>
+                <p class="reviews-catalogue-item-rating">Score 8.8</p>
+              </div>
+              <h3 class="reviews-catalogue-item-title">Elvenar</h3>
+              <p class="reviews-catalogue-item-text">
+                Fantasy browser MMO basato su città, crescita economica ed
+                esplorazione.<br />
+                <br />
+                Elvenar ruota attorno al benessere del tuo insediamento e al
+                delicato equilibrio tra sviluppo economico, espansione e difesa.
+                La sua forza è la sensazione di far crescere uno spazio vivo,
+                con una componente gestionale che resta sempre leggibile e una
+                presentazione fantasy molto pulita.
+              </p>
+              <ul class="reviews-catalogue-features-list">
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Buona centralità di città, risorse e sviluppo progressivo
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Esplorazione dell’area circostante che aggiunge varietà
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Atmosfera fantasy ordinata e adatta a chi ama costruire con
+                    calma
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Valido per chi cerca city-building e MMO browser senza
+                    eccessi
+                  </p>
+                </li>
+              </ul>
+              <ul class="reviews-catalogue-tags-list">
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Fantasy</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Costruzione</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Browser game</p>
+                </li>
+              </ul>
+              <div class="reviews-catalogue-btn-wrapper">
+                <a
+                  href="https://en-play.elvenar.com/?ref=wlxcpe_nl_nl&pid=365309365&external_param=g4fcom-gs-3"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="reviews-catalogue-open-btn"
+                  >Apri il sito</a
+                >
+                <a
+                  href="./methodology.html"
+                  class="reviews-catalogue-evaluate-btn"
+                  >Come valutiamo</a
+                >
+              </div>
+            </div>
+          </li>
+          <li
+            class="swiper-slide reviews-catalogue-list-item"
+            data-title="Sunrise Village"
+            data-genre="simulazione farm casual"
+            data-score="8.8"
+            data-editorial="false"
+            data-browser="false"
+          >
+            <picture>
+              <source
+                srcset="./img/reviews/reviews-catalogue-img6-desk.png"
+                media="(min-width: 1440px)"
+                width="629"
+                height="307" />
+              <source
+                srcset="./img/reviews/reviews-catalogue-img6-mob.png"
+                width="375"
+                height="307" />
+              <img
+                class="reviews-catalogue-img"
+                src="./img/reviews/reviews-catalogue-img6-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="307"
+                loading="lazy"
+            /></picture>
+            <div class="reviews-catalogue-item-text-wrapper">
+              <div class="reviews-catalogue-item-type-wrapper">
+                <p class="reviews-catalogue-item-type">
+                  Scelta morbida per simulazione
+                </p>
+                <p class="reviews-catalogue-item-rating">Score 8.8</p>
+              </div>
+              <h3 class="reviews-catalogue-item-title">Sunrise Village</h3>
+              <p class="reviews-catalogue-item-text">
+                Simulazione agricola con esplorazione, atmosfera calma e mistero
+                leggero.<br />
+                <br />
+                Sunrise Village si colloca in un’area più rilassata del
+                catalogo. Il tono è più morbido, il ritmo meno aggressivo e
+                l’idea di riportare il villaggio alla vita rende il gioco facile
+                da leggere anche per chi preferisce esperienze tranquille, con
+                raccolta, piccoli obiettivi e costruzione graduale.
+              </p>
+              <ul class="reviews-catalogue-features-list">
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Struttura accessibile e ritmo poco frenetico
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Mix di farming, esplorazione e narrazione semplice
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Ottimo per sessioni brevi e progressione serena
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Indicato per chi cerca gestione soft e ambientazione
+                    accogliente
+                  </p>
+                </li>
+              </ul>
+              <ul class="reviews-catalogue-tags-list">
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Simulazione</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Farm</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Casual</p>
+                </li>
+              </ul>
+              <div class="reviews-catalogue-btn-wrapper">
+                <a
+                  href="https://wlg-scrty.com/?E=Ly6I9Wk%2Fv49vDIfXdcjDLaEO908cnc8Q&s1=g4fcom-gs-3&s4=13582-UMYLpnfZJVOvOWdo53GAN2AlkbctRito1Uvn8QYGWWXd1KClRkcRmwTb%3Dnd%3D&s2=CjwKCAjwtIfPBhAzEiwAv9RTJpLpNhho0o3_0TgfN70b4DOQwRF9yu1U_zeh96sPdwPZb9PvJ67VPBoCKm0QAvD_BwE&s5=2~1clickout~2c2a-tag~3Sunrise%20Village"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="reviews-catalogue-open-btn"
+                  >Apri il sito</a
+                >
+                <a
+                  href="./methodology.html"
+                  class="reviews-catalogue-evaluate-btn"
+                  >Come valutiamo</a
+                >
+              </div>
+            </div>
+          </li>
+          <li
+            class="swiper-slide reviews-catalogue-list-item"
+            data-title="Grepolis"
+            data-genre="strategia mitologia browser"
+            data-score="8.7"
+            data-editorial="false"
+            data-browser="true"
+          >
+            <picture>
+              <source
+                srcset="./img/reviews/reviews-catalogue-img7-desk.png"
+                media="(min-width: 1440px)"
+                width="629"
+                height="307" />
+              <source
+                srcset="./img/reviews/reviews-catalogue-img7-mob.png"
+                width="375"
+                height="307" />
+              <img
+                class="reviews-catalogue-img"
+                src="./img/reviews/reviews-catalogue-img7-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="307"
+                loading="lazy"
+            /></picture>
+            <div class="reviews-catalogue-item-text-wrapper">
+              <div class="reviews-catalogue-item-type-wrapper">
+                <p class="reviews-catalogue-item-type">
+                  Molto forte per strategia mitologica
+                </p>
+                <p class="reviews-catalogue-item-rating">Score 8.7</p>
+              </div>
+              <h3 class="reviews-catalogue-item-title">Grepolis</h3>
+              <p class="reviews-catalogue-item-text">
+                Browser strategy ambientato nell’antica Grecia, tra espansione,
+                alleanze e divinità.<br />
+                <br />
+                Grepolis parla direttamente agli amanti della strategia
+                classica. Il gioco punta su costruzione dell’impero, mare,
+                isole, diplomazia e conflitto, con il valore aggiunto del
+                sistema legato agli dei. È una piattaforma che premia chi ama
+                decidere il proprio percorso senza sentirsi troppo guidato.
+              </p>
+              <ul class="reviews-catalogue-features-list">
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Ampio spazio per diplomazia, guerra o crescita economica
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Ambientazione antica ben riconoscibile e tematicamente forte
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Presenza degli dei come strato strategico aggiuntivo
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Ideale per chi vuole libertà decisionale e sviluppo ampio
+                  </p>
+                </li>
+              </ul>
+              <ul class="reviews-catalogue-tags-list">
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Strategia</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Mitologia</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Browser game</p>
+                </li>
+              </ul>
+              <div class="reviews-catalogue-btn-wrapper">
+                <a
+                  href="https://wlg-scrty.com/?E=h7yPyDapEdiAyb570Cyxyw%3D%3D&s1=g4fcom-gs-3&s4=3254-n5YZIn00JhmvTGdD43mGNlcl9fcG8iMh18TnVuYHxWJF1KulSGcAAwM1%3DYS%3D&s2=CjwKCAjwtIfPBhAzEiwAv9RTJpLpNhho0o3_0TgfN70b4DOQwRF9yu1U_zeh96sPdwPZb9PvJ67VPBoCKm0QAvD_BwE&s5=8~1clickout~2c2a-tag~3Grepolis"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="reviews-catalogue-open-btn"
+                  >Apri il sito</a
+                >
+                <a
+                  href="./methodology.html"
+                  class="reviews-catalogue-evaluate-btn"
+                  >Come valutiamo</a
+                >
+              </div>
+            </div>
+          </li>
+          <li
+            class="swiper-slide reviews-catalogue-list-item"
+            data-title="Infinity Kingdom"
+            data-genre="strategia fantasy costruzione"
+            data-score="8.6"
+            data-editorial="false"
+            data-browser="false"
+          >
+            <picture>
+              <source
+                srcset="./img/reviews/reviews-catalogue-img8-desk.png"
+                media="(min-width: 1440px)"
+                width="629"
+                height="307" />
+              <source
+                srcset="./img/reviews/reviews-catalogue-img8-mob.png"
+                width="375"
+                height="307" />
+              <img
+                class="reviews-catalogue-img"
+                src="./img/reviews/reviews-catalogue-img8-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="307"
+                loading="lazy"
+            /></picture>
+            <div class="reviews-catalogue-item-text-wrapper">
+              <div class="reviews-catalogue-item-type-wrapper">
+                <p class="reviews-catalogue-item-type">
+                  Interessante per empire-building fantasy
+                </p>
+                <p class="reviews-catalogue-item-rating">Score 8.6</p>
+              </div>
+              <h3 class="reviews-catalogue-item-title">Infinity Kingdom</h3>
+              <p class="reviews-catalogue-item-text">
+                Strategia MMO con città, eroi, creature mitiche e battaglie su
+                larga scala.<br />
+                <br />
+                Infinity Kingdom mette insieme costruzione del regno, gestione
+                delle risorse e combattimenti in un contesto fantasy ricco e
+                molto leggibile. È adatto a chi vuole una strategia più
+                spettacolare, con presenza di eroi e un mondo che spinge sulla
+                crescita del proprio dominio.
+              </p>
+              <ul class="reviews-catalogue-features-list">
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Buona fusione tra strategia, eroi e city-building
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Ritmo più energico rispetto a simulatori più tranquilli
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Contesto fantasy adatto a chi ama espansione e guerra
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Scelta valida per chi cerca un empire game più vivo e
+                    dinamico
+                  </p>
+                </li>
+              </ul>
+              <ul class="reviews-catalogue-tags-list">
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Strategia</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Fantasy</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Costruzione</p>
+                </li>
+              </ul>
+              <div class="reviews-catalogue-btn-wrapper">
+                <a
+                  href="https://wlg-scrty.com/?E=HklWQadgT79s7escCXyRuBHWSKyexob9&s1=g4fcom-gs-3&s4=14447-HYYecndmJxMvCjdnV3fyNK9l7YcoZiQn1UmnjNYmiWnA1Hjl79c3Fwab%3DrU%3D&s2=CjwKCAjwtIfPBhAzEiwAv9RTJpLpNhho0o3_0TgfN70b4DOQwRF9yu1U_zeh96sPdwPZb9PvJ67VPBoCKm0QAvD_BwE&s5=13~1clickout~2c2a-tag~3Infinity%20Kingdom"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="reviews-catalogue-open-btn"
+                  >Apri il sito</a
+                >
+                <a
+                  href="./methodology.html"
+                  class="reviews-catalogue-evaluate-btn"
+                  >Come valutiamo</a
+                >
+              </div>
+            </div>
+          </li>
+          <li
+            class="swiper-slide reviews-catalogue-list-item"
+            data-title="Foundation: Galactic Frontier"
+            data-genre="sci-fi espansione strategia"
+            data-score="8.5"
+            data-editorial="false"
+            data-browser="false"
+          >
+            <picture>
+              <source
+                srcset="./img/reviews/reviews-catalogue-img9-desk.png"
+                media="(min-width: 1440px)"
+                width="629"
+                height="307" />
+              <source
+                srcset="./img/reviews/reviews-catalogue-img9-mob.png"
+                width="375"
+                height="307" />
+              <img
+                class="reviews-catalogue-img"
+                src="./img/reviews/reviews-catalogue-img9-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="307"
+                loading="lazy"
+            /></picture>
+            <div class="reviews-catalogue-item-text-wrapper">
+              <div class="reviews-catalogue-item-type-wrapper">
+                <p class="reviews-catalogue-item-type">
+                  Scelta valida per sci-fi espansiva
+                </p>
+                <p class="reviews-catalogue-item-rating">Score 8.5</p>
+              </div>
+              <h3 class="reviews-catalogue-item-title">
+                Foundation: Galactic Frontier
+              </h3>
+              <p class="reviews-catalogue-item-text">
+                Strategia RPG sci-fi con flotte, commercio, espansione e
+                politica galattica.<br />
+                <br />
+                Foundation: Galactic Frontier si muove nel territorio della
+                fantascienza più ampia, con flotte, fazioni rivali, progressione
+                e una scala interplanetaria che rende la lettura del gioco più
+                estesa e sistemica. È una buona proposta per chi cerca una space
+                strategy con più strati e una forte identità futuristica.
+              </p>
+              <ul class="reviews-catalogue-features-list">
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Universo ampio con esplorazione e confronto tra fazioni
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Combina strategia, progressione RPG e logiche espansive
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Buona scelta per chi vuole sci-fi e guerra galattica
+                  </p>
+                </li>
+                <li class="reviews-catalogue-features-item">
+                  <p class="reviews-catalogue-features-item-text">
+                    Adatto a giocatori che apprezzano sistemi articolati e
+                    visione lunga
+                  </p>
+                </li>
+              </ul>
+              <ul class="reviews-catalogue-tags-list">
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Sci-fi</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Espansione</p>
+                </li>
+                <li class="reviews-catalogue-tags-item">
+                  <p class="reviews-catalogue-tags-text">Strategia</p>
+                </li>
+              </ul>
+              <div class="reviews-catalogue-btn-wrapper">
+                <a
+                  href="https://wlg-scrty.com/?E=Oj2rd3p4z4y3ZiAR27xpdwewgcMx3Lvc&s1=g4fcom-gs-3&s4=10233-5YY3ZnuKJ0ovIkdoq3dQNLFlEEcFiibJ1zVnaTYhtWzf1PZlCkcqAwLa%3DbE%3D&s2=CjwKCAjwtIfPBhAzEiwAv9RTJpLpNhho0o3_0TgfN70b4DOQwRF9yu1U_zeh96sPdwPZb9PvJ67VPBoCKm0QAvD_BwE&s5=16~1clickout~2c2a-tag~3Foundation:%20Galactic%20Frontier"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="reviews-catalogue-open-btn"
+                  >Apri il sito</a
+                >
+                <a
+                  href="./methodology.html"
+                  class="reviews-catalogue-evaluate-btn"
+                  >Come valutiamo</a
+                >
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

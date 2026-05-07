@@ -1,0 +1,374 @@
+.reviews-catalogue-section {
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-section-wrapper {
+  padding-top: 42px;
+  padding-bottom: 42px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
+
+  @include media(desktop) {
+    padding-top: 42px;
+    padding-bottom: 67px;
+    max-width: 1440px;
+  }
+}
+
+.reviews-catalogue-container {
+  padding: 0;
+
+  @include media(desktop) {
+    padding: 0 75px;
+  }
+}
+
+.reviews-catalogue-form {
+  background: #fff;
+  border-radius: 30px;
+  padding: 36px 10px 47px;
+  margin-bottom: 84px;
+
+  @include media(desktop) {
+    padding: 25px 16px 36px;
+    margin-bottom: 42px;
+  }
+}
+
+.reviews-catalogue-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 26px;
+
+  @include media(desktop) {
+    flex-direction: row;
+  }
+}
+
+.reviews-catalogue-input {
+  background: #fff;
+  border: 1px solid #b4caff;
+  border-radius: 20px;
+  padding: 18px 6px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: #676565;
+  outline: none;
+
+  @include media(desktop) {
+    width: 100%;
+    max-width: 404px;
+  }
+}
+
+.reviews-catalogue-select-wrapper {
+  position: relative;
+
+  @include media(desktop) {
+    width: 100%;
+    max-width: 404px;
+  }
+}
+
+.reviews-catalogue-select {
+  background: #fff;
+  border: 1px solid #b4caff;
+  border-radius: 20px;
+  padding: 16px 50px 16px 16px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  text-align: right;
+  color: #676565;
+  width: 100%;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  @include media(desktop) {
+    padding: 16px 74px 16px 16px;
+    width: 100%;
+  }
+}
+
+.reviews-select-icon {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+
+  @include media(desktop) {
+    right: 40px;
+  }
+}
+
+.reviews-catalogue-filter-chips {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+    flex-direction: row;
+  }
+}
+
+.reviews-catalogue-filter-chip {
+  border: 1px solid #000;
+  border-radius: 15px;
+  padding: 11px 21px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  text-align: center;
+  color: #676565;
+  max-width: max-content;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-filter-chip.active {
+  background: #e9a423;
+  color: #fff;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-form-text {
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: #676565;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-swiper-container {
+  max-width: 355px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 100%;
+  }
+}
+
+.reviews-catalogue-swiper-container.show {
+  visibility: visible;
+}
+
+.reviews-catalogue-swiper-wrapper {
+  @include media(desktop) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch !important;
+    gap: 24px;
+  }
+}
+
+.reviews-catalogue-list-item {
+  background: #fff;
+  border-radius: 30px;
+  padding-bottom: 18px;
+  width: 100% !important;
+  max-width: 375px;
+  min-height: 1248px;
+  display: flex !important;
+  flex-direction: column;
+  overflow: hidden;
+
+  @include media(desktop) {
+    max-width: 629px;
+    min-height: 972px;
+  }
+}
+
+.reviews-catalogue-img {
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-item-text-wrapper {
+  padding: 10px 12px 18px;
+
+  @include media(desktop) {
+    padding: 17px 28px 38px;
+  }
+}
+
+.reviews-catalogue-item-type-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 10px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    align-items: center;
+    gap: 51px;
+    margin-bottom: 17px;
+  }
+}
+
+.reviews-catalogue-item-type {
+  background: #e9a423;
+  border-radius: 50px;
+  padding: 13px 12px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #000;
+  max-width: max-content;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    margin: 0;
+  }
+}
+
+.reviews-catalogue-item-rating {
+  font-family: 'Lato', sans-serif;
+  font-weight: 900;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #e9a423;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-item-title {
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: #000;
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+  }
+}
+.reviews-catalogue-item-text {
+  font-family: 'Lato', sans-serif;
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 1.1;
+  color: #000;
+  margin-bottom: 1em;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-features-list {
+  list-style-type: disc;
+  padding-left: 30px;
+  margin-bottom: 35px;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-features-item {
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-features-item-text {
+  font-family: 'Lato', sans-serif;
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 1.1;
+  color: #000;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 35px;
+
+  @include media(desktop) {
+    gap: 12px;
+  }
+}
+
+.reviews-catalogue-tags-item {
+  border: 1px solid #b4caff;
+  border-radius: 10px;
+  padding: 3px 21px;
+  max-width: max-content;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-tags-text {
+  font-family: 'Lato', sans-serif;
+  font-weight: 900;
+  font-size: 18px;
+  text-align: center;
+  color: #e9a423;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-btn-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 21px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    gap: 80px;
+  }
+}
+
+.reviews-catalogue-open-btn {
+  background: #e9a423;
+  border-radius: 50px;
+  padding: 11px 24px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #000;
+  max-width: max-content;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-catalogue-evaluate-btn {
+  font-family: 'Lato', sans-serif;
+  font-weight: 900;
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #e9a423;
+  max-width: max-content;
+
+  @include media(desktop) {
+  }
+}
