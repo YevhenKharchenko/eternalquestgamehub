@@ -54,7 +54,7 @@
   font-size: 40px;
   line-height: 1.1;
   text-align: center;
-  color: #000;
+  color: #302924;
   margin-bottom: 48px;
 
   @include media(desktop) {
@@ -68,7 +68,7 @@
   font-weight: 400;
   font-size: 20px;
   text-align: center;
-  color: #676565;
+  color: #7c7e80;
   margin-bottom: 41px;
 
   @include media(desktop) {
@@ -89,14 +89,14 @@
 }
 
 .home-hero-reviews-btn {
-  background: #e9a423;
+  background: #016c05;
   border-radius: 20px;
   padding: 17px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -110,14 +110,14 @@
 }
 
 .home-hero-categories-btn {
-  border: 1px solid #b4caff;
+  border: 1px solid #b4ffbf;
   border-radius: 20px;
   padding: 16px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
   display: flex;
   justify-content: center;
   align-items: center;

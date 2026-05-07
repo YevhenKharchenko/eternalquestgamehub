@@ -51,7 +51,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #676565;
+  color: #7c7e80;
 
   @include media(desktop) {
     max-width: 340px;
@@ -99,7 +99,7 @@
 }
 
 .categories-overview-item-contraction {
-  background: #e9a423;
+  background: #016c05;
   border-radius: 100px;
   display: flex;
   justify-content: center;
@@ -107,7 +107,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 700;
   font-size: 16px;
-  color: #676565;
+  color: #7c7e80;
   min-width: 50px;
   width: 50px;
   height: 50px;
@@ -121,7 +121,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 700;
   font-size: 28px;
-  color: #000;
+  color: #302924;
   margin-bottom: 24px;
 
   @include media(desktop) {
@@ -132,7 +132,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #000;
+  color: #302924;
   min-height: 72px;
   margin-bottom: 24px;
 
@@ -151,13 +151,13 @@
 }
 
 .categories-overview-item-game {
-  border: 1px solid #676565;
+  border: 1px solid #7c7e80;
   border-radius: 30px;
   padding: 10px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
     padding: 12px 20px;

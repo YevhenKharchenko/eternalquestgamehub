@@ -37,7 +37,7 @@
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
   transition: color 0.3s ease-in-out;
 
   &:active {
@@ -59,7 +59,7 @@
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
   margin-bottom: 88px;
 }
 
@@ -68,7 +68,7 @@
   font-weight: 900;
   font-size: 11px;
   text-align: center;
-  color: #1258ff;
+  color: #12ff45;
 
   @include media(desktop) {
   }
@@ -111,7 +111,7 @@
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }
@@ -128,14 +128,14 @@
 }
 
 .context-style-btn {
-  border: 1px solid #b4caff;
+  border: 1px solid #b4ffbf;
   border-radius: 50px;
   padding: 9px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }
@@ -143,29 +143,29 @@
 
 .context-sign-in-btn {
   background: #fff;
-  border: 1px solid #e7ecf8;
+  border: 1px solid #e8ffdb;
   border-radius: 50px;
   padding: 9px 15px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }
 }
 
 .context-register-btn {
-  background: #e9a423;
-  border: 1px solid #e7ecf8;
+  background: #016c05;
+  border: 1px solid #e8ffdb;
   border-radius: 50px;
   padding: 9px 13px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }

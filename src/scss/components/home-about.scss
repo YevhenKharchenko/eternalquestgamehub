@@ -62,7 +62,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #676565;
+  color: #7c7e80;
   margin-bottom: 24px;
 
   @include media(desktop) {
@@ -70,14 +70,14 @@
 }
 
 .home-about-btn {
-  background: #e9a423;
+  background: #016c05;
   border-radius: 50px;
   padding: 17px 21px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -99,7 +99,7 @@
 
 .home-about-bottom-text-wrapper {
   background: #fff;
-  border: 1px solid #676565;
+  border: 1px solid #7c7e80;
   border-radius: 30px;
   padding: 24px 9px;
   display: flex;
@@ -116,7 +116,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 32px;
-  color: #000;
+  color: #302924;
   margin-bottom: 10px;
 
   @include media(desktop) {
@@ -127,7 +127,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 300;
   font-size: 20px;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }
@@ -137,7 +137,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 700;
   font-size: 20px;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }

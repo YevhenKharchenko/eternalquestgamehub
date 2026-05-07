@@ -60,7 +60,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #676565;
+  color: #7c7e80;
 
   @include media(desktop) {
   }
@@ -73,7 +73,7 @@
 
 .faq-hero-bottom-text-wrapper {
   background: #fff;
-  border: 1px solid #676565;
+  border: 1px solid #7c7e80;
   border-radius: 30px;
   padding: 67px 17px;
   display: flex;
@@ -90,7 +90,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 32px;
-  color: #000;
+  color: #302924;
   margin-bottom: 10px;
 
   @include media(desktop) {
@@ -101,7 +101,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 300;
   font-size: 20px;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }
@@ -129,7 +129,7 @@
 }
 
 .faq-hero-top-text-btn {
-  background: #b4caff;
+  background: #b4ffbf;
   padding: 15px 21px 15px 45px;
   width: 100%;
   display: flex;
@@ -146,7 +146,7 @@
   font-size: 20px;
   line-height: 1;
   text-transform: uppercase;
-  color: #000;
+  color: #302924;
   text-align: left;
 
   @include media(desktop) {
@@ -177,7 +177,7 @@
   font-weight: 400;
   font-size: 20px;
   line-height: 1.2;
-  color: #000;
+  color: #302924;
   max-height: 0;
   overflow: hidden;
   transition: all 0.3s ease-in-out;

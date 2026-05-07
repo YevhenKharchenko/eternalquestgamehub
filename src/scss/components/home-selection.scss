@@ -63,18 +63,20 @@
   border-radius: 30px;
   width: 100% !important;
   max-width: 355px;
-  min-height: 727px;
+  min-height: 813px;
   display: flex !important;
   flex-direction: column;
   overflow: hidden;
 
   @include media(desktop) {
     max-width: 414px;
-    min-height: 704px;
+    min-height: 750px;
   }
 }
 
 .home-selection-img {
+  border-radius: 30px;
+  overflow: hidden;
   margin-left: auto;
   margin-right: auto;
 
@@ -94,7 +96,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 700;
   font-size: 32px;
-  color: #000;
+  color: #302924;
   margin-bottom: 24px;
 
   @include media(desktop) {
@@ -106,7 +108,7 @@
   font-weight: 300;
   font-size: 20px;
   line-height: 1.1;
-  color: #000;
+  color: #302924;
   margin-bottom: 35px;
 
   @include media(desktop) {
@@ -133,7 +135,7 @@
 }
 
 .home-selection-open-btn {
-  background: #e9a423;
+  background: #016c05;
   border-radius: 50px;
   padding: 11px 24px;
   font-family: 'Lato', sans-serif;
@@ -141,7 +143,7 @@
   font-size: 20px;
   text-transform: uppercase;
   text-align: center;
-  color: #000;
+  color: #302924;
   max-width: max-content;
 
   @include media(desktop) {
@@ -154,7 +156,7 @@
   font-size: 20px;
   text-transform: uppercase;
   text-align: center;
-  color: #e9a423;
+  color: #016c05;
   max-width: max-content;
 
   @include media(desktop) {

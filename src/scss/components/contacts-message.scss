@@ -63,7 +63,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 700;
   font-size: 32px;
-  color: #1e1e1e;
+  color: #302924;
 
   @include media(desktop) {
   }
@@ -118,14 +118,14 @@
 
 .contacts-message-form-input {
   background: #fff;
-  border: 1px solid #b4caff;
+  border: 1px solid #b4ffbf;
   border-radius: 20px;
   padding: 21px;
   outline: transparent;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #676565;
+  color: #7c7e80;
   transition: all 0.3s ease-in-out;
   width: 100%;
 
@@ -140,7 +140,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #676565;
+  color: #7c7e80;
 
   @include media(desktop) {
   }
@@ -151,14 +151,14 @@
 
 .contacts-message-textarea {
   background: #fff;
-  border: 1px solid #b4caff;
+  border: 1px solid #b4ffbf;
   border-radius: 20px;
   padding: 21px;
   outline: transparent;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #676565;
+  color: #7c7e80;
   transition: all 0.3s ease-in-out;
   resize: none;
   width: 100%;
@@ -171,7 +171,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #676565;
+  color: #7c7e80;
 
   @include media(desktop) {
   }
@@ -200,7 +200,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #1e1e1e;
+  color: #302924;
   max-width: 310px;
 
   @include media(desktop) {
@@ -210,13 +210,13 @@
 
 .contacts-message-form-text {
   background: #fff;
-  border: 1px solid #b4caff;
+  border: 1px solid #b4ffbf;
   border-radius: 20px;
   padding: 21px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #676565;
+  color: #7c7e80;
   margin-bottom: 36px;
 
   @include media(desktop) {
@@ -224,7 +224,7 @@
 }
 
 .contacts-message-form-submit-btn {
-  background: #e9a423;
+  background: #016c05;
   border-radius: 20px;
   padding: 23px;
   width: 100%;
@@ -234,7 +234,7 @@
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -275,7 +275,7 @@
 
 .contacts-message-text-wrapper {
   background: #fff;
-  border: 1px solid #676565;
+  border: 1px solid #7c7e80;
   border-radius: 30px;
   padding: 21px 9px;
 
@@ -288,7 +288,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 32px;
-  color: #000;
+  color: #302924;
   margin-bottom: 26px;
 
   @include media(desktop) {
@@ -298,7 +298,7 @@
 .contacts-message-text-wrapper-list {
   list-style-type: disc;
   padding-left: 30px;
-  color: #000;
+  color: #302924;
   margin-bottom: 26px;
 
   @include media(desktop) {
@@ -314,20 +314,20 @@
   font-family: 'Lato', sans-serif;
   font-weight: 300;
   font-size: 20px;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }
 }
 
 .contacts-message-text-wrapper-text {
-  border: 1px solid #b4caff;
+  border: 1px solid #b4ffbf;
   border-radius: 20px;
   padding: 9px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #676565;
+  color: #7c7e80;
 
   @include media(desktop) {
   }

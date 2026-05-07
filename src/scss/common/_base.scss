@@ -43,7 +43,7 @@ html {
 }
 
 .section-title-wrapper {
-  background: #b4caff;
+  background: #b4ffbf;
   border-radius: 30px;
   padding: 8px 22px;
   display: flex;
@@ -58,7 +58,7 @@ html {
 
 .section-title-circle {
   border-radius: 100%;
-  background: #e9a423;
+  background: #016c05;
   min-width: 20px;
   width: 20px;
   height: 20px;
@@ -73,7 +73,7 @@ html {
   font-size: 20px;
   text-transform: uppercase;
   text-align: center;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }
@@ -84,7 +84,7 @@ html {
   font-weight: 700;
   font-size: 40px;
   line-height: 1.1;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
     font-size: 64px;

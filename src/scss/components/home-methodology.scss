@@ -53,14 +53,14 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 1px solid #b4caff;
+  border: 1px solid #b4ffbf;
   border-radius: 50px;
   padding: 17px 26px;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 11px;
   text-align: center;
-  color: #000;
+  color: #302924;
   max-width: max-content;
 
   @include media(desktop) {
@@ -108,7 +108,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 700;
   font-size: 32px;
-  color: #e9a423;
+  color: #016c05;
   margin-bottom: 10px;
 
   @include media(desktop) {
@@ -119,7 +119,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 700;
   font-size: 28px;
-  color: #000;
+  color: #302924;
   margin-bottom: 24px;
 
   @include media(desktop) {
@@ -130,7 +130,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }

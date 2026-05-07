@@ -1,5 +1,5 @@
 .footer {
-  background: #e7ecf8;
+  background: #e8ffdb;
 
   @include media(desktop) {
   }
@@ -88,7 +88,7 @@
   font-weight: 700;
   font-size: 24px;
   text-align: center;
-  color: #000;
+  color: #302924;
   margin-bottom: 25px;
 
   @include media(desktop) {
@@ -101,7 +101,7 @@
   font-weight: 400;
   font-size: 20px;
   text-align: center;
-  color: #000;
+  color: #302924;
   max-width: 272px;
   margin-left: auto;
   margin-right: auto;
@@ -116,7 +116,7 @@
   font-weight: 400;
   font-size: 20px;
   text-align: center;
-  color: #000;
+  color: #302924;
   margin-bottom: 12px;
 
   @include media(desktop) {
@@ -132,7 +132,7 @@
   font-weight: 700;
   font-size: 20px;
   text-align: center;
-  color: #000;
+  color: #302924;
   max-width: max-content;
   margin-left: auto;
   margin-right: auto;
@@ -154,7 +154,7 @@
   font-weight: 700;
   font-size: 24px;
   text-align: center;
-  color: #000;
+  color: #302924;
   margin-bottom: 17px;
 
   @include media(desktop) {
@@ -184,7 +184,7 @@
   font-weight: 400;
   font-size: 20px;
   text-align: center;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }
@@ -195,7 +195,7 @@
   font-weight: 400;
   font-size: 20px;
   text-align: center;
-  color: #000;
+  color: #302924;
   margin-top: 52px;
 
   @include media(desktop) {
@@ -205,7 +205,7 @@
 }
 
 .footer-bottom-wrapper {
-  border-top: 1px solid #e9a423;
+  border-top: 1px solid #016c05;
   padding-top: 40px;
   padding-bottom: 37px;
   display: flex;
@@ -224,7 +224,7 @@
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 20px;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
   }
@@ -235,7 +235,7 @@
   font-weight: 400;
   font-size: 20px;
   text-align: center;
-  color: #000;
+  color: #302924;
 
   @include media(desktop) {
     text-align: right;
